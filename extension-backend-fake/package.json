@@ -4,11 +4,15 @@
   "description": "Canvas LMS API - session auth bypasses restrictions",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node init && node server.js",
     "mock": "node mock-server.js",
-    "dev": "node server.js"
+    "dev": "node init && node server.js"
   },
-  "keywords": ["canvas", "lms", "education"],
+  "keywords": [
+    "canvas",
+    "lms",
+    "education"
+  ],
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
